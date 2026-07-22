@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.life360debug">
+
+    <!-- LSPosed modules don't need a launcher Activity.
+         This manifest is minimal — just enough to declare the Xposed module. -->
+
+    <application
+        android:allowBackup="false"
+        android:label="Life360 Debug Unlocker"
+        android:supportsRtl="true">
+
+        <!-- LSPosed will read xposed_init from assets/ -->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+
+        <!-- Human-readable description shown in LSPosed Manager -->
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Unlocks the hidden Debug Options menu in Life360 Settings. Patches wr1.x.b() to return true and sets UserDefaultPreferenceImpl flag." />
+
+        <!-- Minimum Xposed API version -->
+        <meta-data
+            android:name="xposedminversion"
+            android:value="93" />
+
+        <!-- Recommended scope — only apply to Life360, not other apps -->
+        <meta-data
+            android:name="xposedscope"
+            android:resource="@array/xposed_scope" />
+
+    </application>
+
+</manifest>

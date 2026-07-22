@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Restrict the module scope to only Life360, not system-wide -->
+    <string-array name="xposed_scope">
+        <item>com.life360.android.safetymapd</item>
+    </string-array>
+</resources>

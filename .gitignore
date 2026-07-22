@@ -1,0 +1,13 @@
+.claude/
+*.keystore
+*.xapk
+*.apk
+*.zip
+android-sdk/
+decompiled/
+extracted/
+jadx/
+build/
+.gradle/
+*.class
+out/

@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Only needs to compile against the Xposed API — no resources needed.
+// Install the resulting APK, then enable the module in LSPosed Manager.
+// Scope it to com.life360.android.safetymapd only.
+
+android {
+    namespace 'com.example.life360debug'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.life360debug"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // Xposed Framework API — compileOnly because it's provided by LSPosed at runtime
+    compileOnly 'de.robv.android.xposed:api:82'
+    // Alternative if the above isn't available: use the jar from your LSPosed install
+}
