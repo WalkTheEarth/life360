@@ -4,16 +4,6 @@ LSPosed module that unlocks the hidden **Debug Options** menu in Life360
 (v26.26.0). Also includes a complete reverse-engineered API reference and
 catalog of all 60+ hidden debug screens.
 
-## Quick Start
-
-1. Download `life360-debug-unlocker.apk` from
-   [Releases](https://github.com/.../releases)
-2. Install: `adb install life360-debug-unlocker.apk`
-3. Open **LSPosed Manager** → Modules → enable **Life360 Debug Unlocker**
-4. Scope it to `com.life360.android.safetymapd`
-5. Force stop Life360 and reopen
-6. Go to **Settings** → scroll down → **Debug Options**
-
 ## What You Get
 
 Once enabled, the Settings menu gains a **Debug Options** entry with 11
